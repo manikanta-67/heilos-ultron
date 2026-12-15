@@ -1,0 +1,15 @@
+[package]
+name = "ultron-native"
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+description = "Portable native helpers for ULTRON with an optional NASM x86-64 backend"
+build = "build.rs"
+
+[lib]
+name = "ultron_native"
+path = "src/lib.rs"
+
+[[bench]]
+name = "checksum"
+harness = false

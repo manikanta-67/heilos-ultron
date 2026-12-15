@@ -1,0 +1,102 @@
+{
+  "original_zip": "/mnt/data/OpenJarvis-main.zip",
+  "original_total_files": 2240,
+  "original_total_bytes": 105502799,
+  "original_languages": {
+    "Bash": {
+      "files": 15,
+      "lines": 2238,
+      "bytes": 77114
+    },
+    "PowerShell": {
+      "files": 2,
+      "lines": 834,
+      "bytes": 34865
+    },
+    "HTML5": {
+      "files": 4,
+      "lines": 949,
+      "bytes": 36915
+    },
+    "Python": {
+      "files": 1451,
+      "lines": 336768,
+      "bytes": 11861440
+    },
+    "JavaScript": {
+      "files": 3,
+      "lines": 269,
+      "bytes": 10511
+    },
+    "CSS3": {
+      "files": 3,
+      "lines": 2003,
+      "bytes": 56194
+    },
+    "Rust": {
+      "files": 137,
+      "lines": 33864,
+      "bytes": 1104132
+    },
+    "TypeScript": {
+      "files": 110,
+      "lines": 26908,
+      "bytes": 962253
+    }
+  },
+  "final_total_files": 2271,
+  "final_total_bytes": 105503613,
+  "final_languages": {
+    "Python": {
+      "files": 1453,
+      "lines": 336593,
+      "bytes": 11855480
+    },
+    "HTML5": {
+      "files": 4,
+      "lines": 949,
+      "bytes": 36953
+    },
+    "TypeScript": {
+      "files": 110,
+      "lines": 26710,
+      "bytes": 956030
+    },
+    "Bash": {
+      "files": 16,
+      "lines": 2273,
+      "bytes": 78603
+    },
+    "Rust": {
+      "files": 140,
+      "lines": 34008,
+      "bytes": 1108977
+    },
+    "x86-64 Assembly": {
+      "files": 2,
+      "lines": 106,
+      "bytes": 1886
+    },
+    "CSS3": {
+      "files": 3,
+      "lines": 2003,
+      "bytes": 56123
+    },
+    "JavaScript": {
+      "files": 3,
+      "lines": 269,
+      "bytes": 10511
+    },
+    "PowerShell": {
+      "files": 2,
+      "lines": 851,
+      "bytes": 36578
+    }
+  },
+  "external_dependencies_added": 0,
+  "notes": [
+    "Counts cover source files with the listed extensions; generated documentation, lockfiles and images are not counted as language source lines.",
+    "The new NASM and Rust helper is functional code, but compile/runtime benchmarks could not be run in this environment.",
+    "No test coverage percentage is claimed."
+  ]
+}

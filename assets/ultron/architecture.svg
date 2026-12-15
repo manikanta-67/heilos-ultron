@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="840" viewBox="0 0 1200 840" role="img" aria-labelledby="title desc">
+<title id="title">ULTRON system architecture</title><desc id="desc">Layered diagram from React frontend through API, orchestration, native engine, providers and local memory.</desc>
+<defs>
+ <linearGradient id="g" x1="0" x2="1"><stop stop-color="#d4af37"/><stop offset="1" stop-color="#9a6320"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="8"/></filter>
+</defs>
+<rect width="1200" height="840" rx="34" fill="#08090b"/>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <text x="600" y="68" fill="#f0d27d" font-size="32" font-weight="bold" letter-spacing="6">ULTRON · SYSTEM ARCHITECTURE</text>
+ <g fill="#d4af37" opacity=".13" filter="url(#shadow)"><rect x="225" y="112" width="750" height="600" rx="35"/></g>
+ <g stroke="url(#g)" stroke-width="2" fill="#15120d">
+  <rect x="225" y="116" width="750" height="94" rx="18"/><rect x="225" y="246" width="750" height="94" rx="18"/>
+  <rect x="225" y="376" width="750" height="94" rx="18"/><rect x="225" y="506" width="355" height="94" rx="18"/><rect x="620" y="506" width="355" height="94" rx="18"/>
+  <rect x="225" y="636" width="750" height="94" rx="18"/>
+ </g>
+ <g fill="#f1d27b" font-size="24" font-weight="bold">
+  <text x="600" y="154">WEB / DESKTOP EXPERIENCE</text>
+  <text x="600" y="184" fill="#c6b99b" font-size="16" font-weight="normal">React · TypeScript · JavaScript · HTML · CSS · Tauri</text>
+  <text x="600" y="284">API + AUTHENTICATION BOUNDARY</text>
+  <text x="600" y="314" fill="#c6b99b" font-size="16" font-weight="normal">FastAPI · validation · rate limits · permission checks</text>
+  <text x="600" y="414">PYTHON ORCHESTRATION</text>
+  <text x="600" y="444" fill="#c6b99b" font-size="16" font-weight="normal">Agents · model routing · tools · streaming · memory policy</text>
+  <text x="402" y="544">RUST NATIVE LAYER</text><text x="402" y="574" fill="#c6b99b" font-size="15" font-weight="normal">Core · storage · safety</text>
+  <text x="797" y="544">OPTIONAL NASM</text><text x="797" y="574" fill="#c6b99b" font-size="15" font-weight="normal">x86-64 byte checksum</text>
+  <text x="600" y="674">EXISTING DATA + MODEL PROVIDERS</text>
+  <text x="600" y="704" fill="#c6b99b" font-size="16" font-weight="normal">SQLite memory · configured local/cloud engines · existing connectors</text>
+ </g>
+ <g stroke="#d4af37" stroke-width="3" fill="none"><path d="M600 210v30m0 0-8-10m8 10 8-10M600 340v30m0 0-8-10m8 10 8-10M402 470v30m0 0-8-10m8 10 8-10M797 470v30m0 0-8-10m8 10 8-10M402 600v28m0 0-8-10m8 10 8-10M797 600v28m0 0-8-10m8 10 8-10"/></g>
+ <text x="600" y="790" fill="#b7a57d" font-size="16">Compatibility note: legacy package paths, config paths and storage identifiers are retained.</text>
+</g>
+</svg>

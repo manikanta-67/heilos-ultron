@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">ULTRON capabilities</title><desc id="desc">Six product capability panels: assistant, agents, memory, voice, integrations and security.</desc>
+<rect width="1200" height="620" rx="30" fill="#08090b"/>
+<text x="600" y="68" text-anchor="middle" fill="#f0d27d" font-family="Arial,sans-serif" font-size="32" letter-spacing="6">BUILT AROUND YOUR WORKFLOW</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <g stroke="#9a7028" stroke-width="2" fill="#15120d">
+  <rect x="70" y="130" width="320" height="180" rx="20"/><rect x="440" y="130" width="320" height="180" rx="20"/><rect x="810" y="130" width="320" height="180" rx="20"/>
+  <rect x="70" y="350" width="320" height="180" rx="20"/><rect x="440" y="350" width="320" height="180" rx="20"/><rect x="810" y="350" width="320" height="180" rx="20"/>
+ </g>
+ <g fill="none" stroke="#d4af37" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M210 174h40v36h-40zM220 210v22m20-22v22M205 232h50"/><circle cx="600" cy="196" r="30"/><path d="M570 196h60m-30-30v60m-22-22 44 44m0-44-44 44"/>
+  <ellipse cx="970" cy="195" rx="38" ry="26"/><path d="M932 195h76M970 169v52"/>
+  <rect x="207" y="385" width="46" height="65" rx="23"/><path d="M190 426v10c0 22 15 36 40 36s40-14 40-36v-10m-40 46v18"/>
+  <path d="M590 396h20l12 18-12 18h-20l-12-18zM600 414v42m-22 0h44"/><path d="M940 410l30-20 30 20v32l-30 20-30-20zM957 424l10 10 20-23"/>
+ </g>
+ <g fill="#f1d27b" font-size="22" font-weight="bold">
+  <text x="230" y="265">AI ASSISTANT</text><text x="600" y="265">INTELLIGENT AGENTS</text><text x="970" y="265">PERSISTENT MEMORY</text>
+  <text x="230" y="485">VOICE INTERACTION</text><text x="600" y="485">PROVIDER CONNECTORS</text><text x="970" y="485">SECURITY CONTROLS</text>
+ </g>
+ <g fill="#b7a57d" font-size="14"><text x="230" y="287">Chat · streaming · tools</text><text x="600" y="287">Orchestration · task status</text><text x="970" y="287">Existing SQLite storage</text><text x="230" y="507">Speech hooks when configured</text><text x="600" y="507">Local and cloud engines</text><text x="970" y="507">Validation · permissions · redaction</text></g>
+</g>
+</svg>

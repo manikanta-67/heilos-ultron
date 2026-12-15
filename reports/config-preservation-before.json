@@ -1,0 +1,65 @@
+{
+  "protected_files": [
+    {
+      "path": "configs/openjarvis/config.toml",
+      "bytes": 5948,
+      "sha256": "4d7f43e404b96861fc6a9f551520c80be802853c21217ff562fa5a3f35a56af1"
+    },
+    {
+      "path": "deploy/docker/.env.example",
+      "bytes": 327,
+      "sha256": "64c51121dc7fb351f755396a0dae44c840ab5875a650c3d49c1134df220298a9"
+    },
+    {
+      "path": "frontend/src/lib/supabase.ts",
+      "bytes": 627,
+      "sha256": "5e9e44e48134ece8fe7ee8337e6ced8b6c16741f7c380b0882f06faea8c16115"
+    },
+    {
+      "path": "frontend/src/lib/store.ts",
+      "bytes": 21032,
+      "sha256": "253200113466ff22836d35f76564fcfea77fddb90a22775cf4dc0609ae92be1c"
+    },
+    {
+      "path": "frontend/src/lib/api.ts",
+      "bytes": 41906,
+      "sha256": "aa11df78ecac68db0949690f3f6f0211a65d9bd13a98e0b9bc4c0b52a7ca6fd6"
+    },
+    {
+      "path": "src/openjarvis/core/config.py",
+      "bytes": 83618,
+      "sha256": "91361d35f08fc0cccff16569526a451f3ba8c49b6a52115c8182adcac6b8a1c6"
+    },
+    {
+      "path": "src/openjarvis/core/credentials.py",
+      "bytes": 7813,
+      "sha256": "af0d5af682e08bb0c55c37661fa4337bb428431554deb41b97276e885226409a"
+    },
+    {
+      "path": "src/openjarvis/core/paths.py",
+      "bytes": 4785,
+      "sha256": "310c7bc606ab5f5dd4a9fccccd2cd3b8c09d994618634dca419d3bc3a422c81f"
+    },
+    {
+      "path": "src/openjarvis/tools/storage/sqlite.py",
+      "bytes": 5082,
+      "sha256": "7f07b0298b8fdb42105290527df353dda69ff76ceb2ef77c1c855b4a7a25603d"
+    },
+    {
+      "path": "rust/crates/openjarvis-tools/src/storage/sqlite.rs",
+      "bytes": 20548,
+      "sha256": "e5937364aafa107da4755bda818a626f32933a3ac5ee817b96c47b787ea4d3d5"
+    },
+    {
+      "path": "deploy/systemd/openjarvis.service",
+      "bytes": 1358,
+      "sha256": "a519442eb3f3d67fe876d855c04e0eca29c3f02ff2fab9d3f1a88889fb865ab7"
+    },
+    {
+      "path": "deploy/windows/install.ps1",
+      "bytes": 26937,
+      "sha256": "7b42b91086e4e1eeea11bf686fb323ce5a3ae63c6e2663ff18c1ae97d4b14718"
+    }
+  ],
+  "note": "Hashes only; no credentials or configuration values are included."
+}

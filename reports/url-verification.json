@@ -1,0 +1,17 @@
+{
+  "new_document_local_links_missing": [],
+  "new_document_local_links_passed": true,
+  "owner_github_profile": "https://github.com/manikanta-67",
+  "owner_linkedin": "https://www.linkedin.com/in/b-mokshith-m-1a7993455/",
+  "owner_portfolio": "https://bmanikantaportfolio.netlify.app/",
+  "upstream_repository": "https://github.com/open-jarvis/OpenJarvis",
+  "upstream_research_paper": "https://arxiv.org/abs/2605.17172",
+  "ultron_repository_url": null,
+  "release_url": null,
+  "notes": [
+    "GitHub owner profile was accessible and links to the supplied LinkedIn and portfolio pages. The direct LinkedIn and portfolio page fetches did not return page content in the verification session.",
+    "The upstream source repository and research paper were accessible.",
+    "No ULTRON repository, release, deployment or documentation host URL is invented.",
+    "Inherited upstream documentation may contain original upstream links; these remain labelled as inherited references and were not all exhaustively live-checked."
+  ]
+}
