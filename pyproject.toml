@@ -74,7 +74,7 @@ inference-mlx = ["mlx-lm>=0.31.1; sys_platform == 'darwin'"]
 # server package requires setuptools<81 on Python 3.12 and later.
 inference-cloud = [
     "openai>=1.30",
-    "anthropic>=0.30",
+    "anthropic>=2.20.0",
 ]
 inference-google = [
     "google-genai>=1.0",
