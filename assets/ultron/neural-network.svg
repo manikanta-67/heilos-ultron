@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-labelledby="title desc">
+<title id="title">ULTRON neural network</title><desc id="desc">A glowing gold and red neural network with connected nodes on a dark graphite background.</desc>
+<defs>
+  <radialGradient id="bg"><stop offset="0" stop-color="#252017"/><stop offset="1" stop-color="#08090b"/></radialGradient>
+  <radialGradient id="gold"><stop offset="0" stop-color="#fff2bf"/><stop offset=".45" stop-color="#e3b64f"/><stop offset="1" stop-color="#9b641d"/></radialGradient>
+  <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect width="1200" height="600" rx="34" fill="url(#bg)"/>
+<g stroke="#b98a35" stroke-opacity=".48" stroke-width="2" fill="none">
+  <path d="M120 300 260 160 420 235 585 125 760 230 920 145 1080 300 920 455 760 370 585 475 420 365 260 440Z"/>
+  <path d="M120 300 420 235 760 230 1080 300M120 300 420 365 760 370 1080 300M260 160 260 440M420 235 420 365M585 125 585 475M760 230 760 370M920 145 920 455"/>
+  <path d="M260 160 585 125 920 145M260 440 585 475 920 455" stroke="#d66b70" stroke-opacity=".44"/>
+</g>
+<g fill="url(#gold)" stroke="#f8d889" stroke-width="2" filter="url(#glow)">
+  <circle cx="120" cy="300" r="16"/><circle cx="260" cy="160" r="12"/><circle cx="260" cy="440" r="12"/>
+  <circle cx="420" cy="235" r="15"/><circle cx="420" cy="365" r="15"/><circle cx="585" cy="125" r="14"/>
+  <circle cx="585" cy="300" r="28"/><circle cx="585" cy="475" r="14"/><circle cx="760" cy="230" r="15"/>
+  <circle cx="760" cy="370" r="15"/><circle cx="920" cy="145" r="12"/><circle cx="920" cy="455" r="12"/><circle cx="1080" cy="300" r="16"/>
+</g>
+<circle cx="585" cy="300" r="68" fill="none" stroke="#d4af37" stroke-width="2" stroke-opacity=".65"/>
+<circle cx="585" cy="300" r="94" fill="none" stroke="#a34b55" stroke-width="1.5" stroke-opacity=".55" stroke-dasharray="5 12"/>
+<text x="585" y="555" fill="#e7c36f" font-family="Arial,sans-serif" font-size="22" letter-spacing="8" text-anchor="middle">ULTRON INTELLIGENCE ENGINE</text>
+</svg>

@@ -1,0 +1,103 @@
+{
+  "protected_files": [
+    {
+      "path": "configs/openjarvis/config.toml",
+      "bytes_after": 5948,
+      "sha256_before": "4d7f43e404b96861fc6a9f551520c80be802853c21217ff562fa5a3f35a56af1",
+      "sha256_after": "4d7f43e404b96861fc6a9f551520c80be802853c21217ff562fa5a3f35a56af1",
+      "exact_match": true,
+      "reason_for_change": null
+    },
+    {
+      "path": "deploy/docker/.env.example",
+      "bytes_after": 327,
+      "sha256_before": "64c51121dc7fb351f755396a0dae44c840ab5875a650c3d49c1134df220298a9",
+      "sha256_after": "64c51121dc7fb351f755396a0dae44c840ab5875a650c3d49c1134df220298a9",
+      "exact_match": true,
+      "reason_for_change": null
+    },
+    {
+      "path": "frontend/src/lib/supabase.ts",
+      "bytes_after": 627,
+      "sha256_before": "5e9e44e48134ece8fe7ee8337e6ced8b6c16741f7c380b0882f06faea8c16115",
+      "sha256_after": "5e9e44e48134ece8fe7ee8337e6ced8b6c16741f7c380b0882f06faea8c16115",
+      "exact_match": true,
+      "reason_for_change": null
+    },
+    {
+      "path": "frontend/src/lib/store.ts",
+      "bytes_after": 21030,
+      "sha256_before": "253200113466ff22836d35f76564fcfea77fddb90a22775cf4dc0609ae92be1c",
+      "sha256_after": "efff68763f92aa4919ee3727044772d1db3c1c9288f2a0316385947b81371e48",
+      "exact_match": false,
+      "reason_for_change": "Changed only the default theme for new installs; retained all existing localStorage keys and saved-value parsing."
+    },
+    {
+      "path": "frontend/src/lib/api.ts",
+      "bytes_after": 41783,
+      "sha256_before": "aa11df78ecac68db0949690f3f6f0211a65d9bd13a98e0b9bc4c0b52a7ca6fd6",
+      "sha256_after": "3089f432cb471a4a5053ec7fd1d4318059c2c27478531b88a90706802dc4dfad",
+      "exact_match": false,
+      "reason_for_change": "Removed the VITE_OPENJARVIS_API_KEY build-time fallback because VITE_ values are public browser code; retained API URL and user-entered local server token behavior."
+    },
+    {
+      "path": "src/openjarvis/core/config.py",
+      "bytes_after": 83618,
+      "sha256_before": "91361d35f08fc0cccff16569526a451f3ba8c49b6a52115c8182adcac6b8a1c6",
+      "sha256_after": "91361d35f08fc0cccff16569526a451f3ba8c49b6a52115c8182adcac6b8a1c6",
+      "exact_match": true,
+      "reason_for_change": null
+    },
+    {
+      "path": "src/openjarvis/core/credentials.py",
+      "bytes_after": 7813,
+      "sha256_before": "af0d5af682e08bb0c55c37661fa4337bb428431554deb41b97276e885226409a",
+      "sha256_after": "af0d5af682e08bb0c55c37661fa4337bb428431554deb41b97276e885226409a",
+      "exact_match": true,
+      "reason_for_change": null
+    },
+    {
+      "path": "src/openjarvis/core/paths.py",
+      "bytes_after": 4773,
+      "sha256_before": "310c7bc606ab5f5dd4a9fccccd2cd3b8c09d994618634dca419d3bc3a422c81f",
+      "sha256_after": "bfeeef7a727317d2f8c3051cf18e2d8283080f8487b7a806d589198331c77e87",
+      "exact_match": false,
+      "reason_for_change": "Extended the source-tree guard to recognize the new ultron-ai distribution name while retaining the existing ~/.openjarvis data directory and OPENJARVIS_HOME behavior."
+    },
+    {
+      "path": "src/openjarvis/tools/storage/sqlite.py",
+      "bytes_after": 5082,
+      "sha256_before": "7f07b0298b8fdb42105290527df353dda69ff76ceb2ef77c1c855b4a7a25603d",
+      "sha256_after": "7f07b0298b8fdb42105290527df353dda69ff76ceb2ef77c1c855b4a7a25603d",
+      "exact_match": true,
+      "reason_for_change": null
+    },
+    {
+      "path": "rust/crates/openjarvis-tools/src/storage/sqlite.rs",
+      "bytes_after": 20548,
+      "sha256_before": "e5937364aafa107da4755bda818a626f32933a3ac5ee817b96c47b787ea4d3d5",
+      "sha256_after": "e5937364aafa107da4755bda818a626f32933a3ac5ee817b96c47b787ea4d3d5",
+      "exact_match": true,
+      "reason_for_change": null
+    },
+    {
+      "path": "deploy/systemd/openjarvis.service",
+      "bytes_after": 1354,
+      "sha256_before": "a519442eb3f3d67fe876d855c04e0eca29c3f02ff2fab9d3f1a88889fb865ab7",
+      "sha256_after": "1608a643573902b2ef6070d5cca13ab0b816ad2500d97062f78458012de34b54",
+      "exact_match": false,
+      "reason_for_change": "Changed the displayed service description and executable from jarvis to ultron; kept the existing environment variable names, service identity and config paths."
+    },
+    {
+      "path": "deploy/windows/install.ps1",
+      "bytes_after": 28654,
+      "sha256_before": "7b42b91086e4e1eeea11bf686fb323ce5a3ae63c6e2663ff18c1ae97d4b14718",
+      "sha256_after": "a4a7c18cc2cfbe245479f2ee3543bbbfc462b11e997149f40e39319747a5b8b2",
+      "exact_match": false,
+      "reason_for_change": "Replaced implicit upstream cloning with local-source detection/copy; retained OPENJARVIS_HOME, OPENJARVIS_ROOT, OPENJARVIS_REPO_URL and legacy install root."
+    }
+  ],
+  "exact_match_count": 7,
+  "changed_with_documented_reason_count": 5,
+  "secrets_excluded": true
+}

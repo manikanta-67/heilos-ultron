@@ -1,0 +1,103 @@
+{
+  "populated_env_files": [],
+  "credential_files": [],
+  "database_files": [],
+  "high_confidence_secret_pattern_matches": [
+    {
+      "file": "rust/crates/openjarvis-security/src/taint.rs",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "rust/crates/openjarvis-security/src/guardrails.rs",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "rust/crates/openjarvis-security/src/scanner.rs",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "docs/user-guide/security.md",
+      "pattern": "AWS access key"
+    },
+    {
+      "file": "tests/security/test_guardrails.py",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "tests/security/test_setup_security.py",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "tests/security/test_credential_stripper.py",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "tests/security/test_credential_stripper.py",
+      "pattern": "GitHub token"
+    },
+    {
+      "file": "tests/security/test_credential_stripper.py",
+      "pattern": "AWS access key"
+    },
+    {
+      "file": "tests/security/test_log_sanitization.py",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "tests/security/test_log_sanitization.py",
+      "pattern": "AWS access key"
+    },
+    {
+      "file": "tests/security/test_log_sanitization.py",
+      "pattern": "Slack bot token"
+    },
+    {
+      "file": "tests/security/test_taint.py",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "tests/security/test_taint.py",
+      "pattern": "GitHub token"
+    },
+    {
+      "file": "tests/security/test_scanner.py",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "tests/security/test_scanner.py",
+      "pattern": "AWS access key"
+    },
+    {
+      "file": "tests/security/test_boundary_guard.py",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "tests/security/test_boundary_guard.py",
+      "pattern": "AWS access key"
+    },
+    {
+      "file": "tests/analytics/test_redaction.py",
+      "pattern": "OpenAI-style secret"
+    },
+    {
+      "file": "tests/analytics/test_redaction.py",
+      "pattern": "GitHub token"
+    },
+    {
+      "file": "tests/analytics/test_redaction.py",
+      "pattern": "Google API key"
+    },
+    {
+      "file": "tests/analytics/test_redaction.py",
+      "pattern": "AWS access key"
+    },
+    {
+      "file": "tests/analytics/test_redaction.py",
+      "pattern": "Slack bot token"
+    }
+  ],
+  "frontend_build_secret_fallback_removed": true,
+  "server_api_key_variable_name_preserved": true,
+  "public_supabase_anon_key_variable_retained": true,
+  "sqlite_storage_source_exactly_preserved": true
+}
